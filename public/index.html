@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>L4F Snake — Eat apples to win</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">L4F SNAKE</div>
+    <div class="controls">
+      <div class="score-wrap">Score: <span id="score">0</span></div>
+      <button id="startBtn" class="btn">Start / Restart</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="game-card">
+      <canvas id="game" width="640" height="640" aria-label="Snake game"></canvas>
+      <div class="hud">
+        <div id="status" class="status">Press Start</div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <section class="panel">
+        <h3>Tips</h3>
+        <ul>
+          <li>Gunakan tombol panah atau WASD untuk bergerak.</li>
+          <li>Makan apel untuk menambah skor (+1 tiap apel).</li>
+          <li>Tantangan ini membuatmu berpikir — selamat mencoba!</li>
+        </ul>
+      </section>
+
+      <section class="panel taunt-panel" id="tauntPanel" aria-live="polite">
+        <!-- taunt messages will be injected here -->
+      </section>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <small>CTF — flag tidak berada di source page.</small>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
